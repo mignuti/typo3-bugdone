@@ -1,0 +1,23 @@
+# cat=basic/enable/010; type=boolean; label=Report PHP errors to bugd.one: Uncaught exceptions, errors in content elements ("Oops, an error occurred!"), errors logged by TYPO3 (e.g. failed scheduler tasks) and fatal errors – in frontend, backend and CLI. Needs the server key below.
+phpErrors = 0
+
+# cat=basic/enable/020; type=string; label=Server key (bk_server_…): From bugd.one → Project → Settings. Secret: stored in plain text in the TYPO3 system configuration (config/system/settings.php), never sent to visitors. Recommended instead: leave empty and set the environment variable BUGDONE_SERVER_KEY (takes precedence). Use the server key of the same project as the project key; replace it when you switch projects. Check it with: vendor/bin/typo3 bugdone:test
+serverKey =
+
+# cat=basic/enable/030; type=boolean; label=Also report warnings: PHP warnings and log entries of level "warning" (can produce many reports)
+phpWarnings = 0
+
+# cat=basic/other/040; type=options[Automatic (TYPO3 application context)=auto,production=production,staging=staging,development=development]; label=Environment: Only production triggers e-mails, webhooks and chat messages in bugd.one. Automatic: Development/Testing context = development
+environment = auto
+
+# cat=basic/other/050; type=string; label=Release (optional): Version shown with the crashes. Empty = TYPO3 version
+release =
+
+# cat=basic/other/060; type=string; label=Host (advanced): Only change for self-hosting or tests. https only (http only for localhost and private IPs)
+host = https://bugd.one
+
+# cat=basic/enable/070; type=boolean; label=Report extensions (for "Since the update of …"): Sends the names and versions of TYPO3, PHP and the installed extensions to bugd.one when they change (checked at most every 10 minutes), so bugd.one can show which update an error started with. No personal data. Needs the server key.
+reportComponents = 1
+
+# cat=basic/enable/080; type=boolean; label=Report silent failures: Problems that raise no PHP error – scheduler tasks overdue by more than an hour or failed on their last run, e-mails that could not be sent – are reported as "SilentFailure" crashes (checked at most every 15 minutes, each problem at most every 6 hours). Needs "Report PHP errors".
+silentFailures = 1

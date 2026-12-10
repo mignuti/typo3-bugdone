@@ -1,0 +1,4 @@
+# Site Set (TYPO3 13.4+, Standard ab TYPO3 14): dasselbe TypoScript wie das statische Template.
+# Die Site-Einstellungen dieses Sets stehen als gleichnamige Konstanten bereit ({$plugin.tx_bugdone.*}).
+# Nicht zusätzlich das statische Template einbinden.
+@import 'EXT:bugdone/Configuration/TypoScript/setup.typoscript'

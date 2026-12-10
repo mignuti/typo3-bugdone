@@ -1,0 +1,43 @@
+plugin.tx_bugdone {
+    # cat=bugd.one/enable/010; type=string; label=Project key (bk_live_…): Public project key from bugd.one → Project → Settings. Without a valid key nothing is added to the page. Never enter the server key (bk_server_…) here.
+    projectKey =
+
+    # cat=bugd.one/enable/020; type=boolean; label=Show the report button: Lets visitors report bugs (text and screenshot, plus photos and voice messages if support is enabled in bugd.one)
+    widget = 1
+
+    # cat=bugd.one/enable/030; type=boolean; label=Capture JavaScript errors: Loads the bugd.one crash reporter on every page and reports unhandled errors
+    jsCapture = 0
+
+    # cat=bugd.one/enable/035; type=boolean; label=Also report failed requests: With JavaScript error tracking – requests from the page to your own site that fail with a server error (5xx) or a network error, e.g. forms or shop requests. Sent: method, path without query string, status code – never request or response bodies.
+    httpErrors = 0
+
+    # cat=bugd.one/enable/040; type=options[Everyone=everyone,Logged-in frontend users only=frontendUsers,Logged-in backend users only (for testing)=backendUsers]; label=Show the report button to
+    audience = everyone
+
+    # cat=bugd.one/enable/050; type=int+; label=Privacy policy page (page ID): Linked next to the consent checkbox in the report form. 0 = bugd.one privacy policy
+    privacyPage = 0
+
+    # cat=bugd.one/other/060; type=options[Pill (text on desktop, icon on mobile)=pill,Pill with text everywhere=pill-always,Icon only=icon,Text only=text,Side tab=tab]; label=Button style
+    buttonStyle = pill
+
+    # cat=bugd.one/other/070; type=options[Bottom right=bottom-right,Bottom left=bottom-left]; label=Button position
+    position = bottom-right
+
+    # cat=bugd.one/other/072; type=string; label=Bottom offset in px (optional): Only needed if another floating button (chat, callback, cookie settings) sits in the same corner, e.g. 90. Whole number 0–400. Empty = 16 px. Not used for the side tab
+    offsetY =
+
+    # cat=bugd.one/other/074; type=string; label=Side offset in px (optional): Distance from the left or right edge. Only needed if another floating button sits in the same corner. Whole number 0–400. Empty = 16 px. Not used for the side tab
+    offsetX =
+
+    # cat=bugd.one/color/080; type=string; label=Primary color (optional, e.g. #0d9488): Empty = bugd.one default
+    color =
+
+    # cat=bugd.one/other/090; type=options[Automatic (TYPO3 application context)=auto,production=production,staging=staging,development=development]; label=Environment: Only production triggers e-mails, webhooks and chat messages in bugd.one. Automatic: Development/Testing context = development
+    environment = auto
+
+    # cat=bugd.one/other/100; type=string; label=Release (optional): Version shown with reports and crashes. Empty = TYPO3 version
+    release =
+
+    # cat=bugd.one/other/110; type=string; label=Host (advanced): Only change for self-hosting or tests. https only (http only for localhost and private IPs)
+    host = https://bugd.one
+}

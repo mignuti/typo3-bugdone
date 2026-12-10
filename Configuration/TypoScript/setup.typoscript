@@ -1,0 +1,42 @@
+# bugd.one: Crash-Reporter in den <head>, Meldeformular ans Seitenende.
+# Pruefung und Kodierung aller Werte in Mignuti\Bugdone\Frontend\Snippet –
+# ohne gueltigen Projekt-Key wird nichts ausgegeben.
+# Heisst das PAGE-Objekt der Website nicht „page“, diese Zeilen auf den eigenen Namen anpassen.
+
+plugin.tx_bugdone.settings {
+    projectKey = {$plugin.tx_bugdone.projectKey}
+    widget = {$plugin.tx_bugdone.widget}
+    jsCapture = {$plugin.tx_bugdone.jsCapture}
+    httpErrors = {$plugin.tx_bugdone.httpErrors}
+    privacyPage = {$plugin.tx_bugdone.privacyPage}
+    buttonStyle = {$plugin.tx_bugdone.buttonStyle}
+    position = {$plugin.tx_bugdone.position}
+    offsetX = {$plugin.tx_bugdone.offsetX}
+    offsetY = {$plugin.tx_bugdone.offsetY}
+    color = {$plugin.tx_bugdone.color}
+    environment = {$plugin.tx_bugdone.environment}
+    release = {$plugin.tx_bugdone.release}
+    host = {$plugin.tx_bugdone.host}
+}
+
+page.headerData.1703 = USER
+page.headerData.1703 {
+    userFunc = Mignuti\Bugdone\Frontend\Snippet->head
+    settings < plugin.tx_bugdone.settings
+}
+
+page.footerData.1703 = USER
+page.footerData.1703 {
+    userFunc = Mignuti\Bugdone\Frontend\Snippet->body
+    settings < plugin.tx_bugdone.settings
+}
+
+# Meldeknopf nur fuer angemeldete Frontend-Benutzer bzw. nur fuer Redakteure mit
+# Backend-Login (zum Testen). Bedingungen sind Teil des Seiten-Caches.
+[ '{$plugin.tx_bugdone.audience}' == 'frontendUsers' && !frontend.user.isLoggedIn ]
+page.footerData.1703 >
+[END]
+
+[ '{$plugin.tx_bugdone.audience}' == 'backendUsers' && !backend.user.isLoggedIn ]
+page.footerData.1703 >
+[END]

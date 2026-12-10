@@ -1,0 +1,33 @@
+# Nur Testbefehl und Listener werden als Dienste registriert (bewusst kein Scannen von
+# Classes/: Frontend-Snippet, Reporter und Log-Writer laufen ohne Dependency Injection).
+services:
+  Mignuti\Bugdone\Command\TestCommand:
+    public: true
+    tags:
+      - name: console.command
+        command: 'bugdone:test'
+        description: 'Sends a test error to bugd.one to check the PHP error tracking'
+        schedulable: false
+
+  # Bestand der Erweiterungen nach (De-)Aktivierung sofort prüfen; fehlgeschlagene E-Mails zählen (stille Fehler).
+  Mignuti\Bugdone\EventListener\HealthListener:
+    tags:
+      - name: event.listener
+        identifier: 'bugdone-health-package-activated'
+        event: TYPO3\CMS\Core\Package\Event\AfterPackageActivationEvent
+        method: 'packageChanged'
+      - name: event.listener
+        identifier: 'bugdone-health-package-deactivated'
+        event: TYPO3\CMS\Core\Package\Event\AfterPackageDeactivationEvent
+        method: 'packageChanged'
+      - name: event.listener
+        identifier: 'bugdone-health-mail-failed'
+        event: Symfony\Component\Mailer\Event\FailedMessageEvent
+        method: 'mailFailed'
+
+  # Beim Deaktivieren der Erweiterung var/bugdone (lokale Drossel) entfernen.
+  Mignuti\Bugdone\EventListener\PackageDeactivation:
+    tags:
+      - name: event.listener
+        identifier: 'bugdone-package-deactivation'
+        event: TYPO3\CMS\Core\Package\Event\AfterPackageDeactivationEvent

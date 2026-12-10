@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="EXT:bugdone/Configuration/Sets/Bugdone/labels.xlf" date="2026-11-27T12:00:00Z" product-name="bugdone">
+    <header/>
+    <body>
+      <trans-unit id="label">
+        <source>bugd.one – Bug Reports &amp; Error Tracking</source>
+        <target>bugd.one – Bug-Reports &amp; Fehler-Tracking</target>
+      </trans-unit>
+      <trans-unit id="categories.bugdone">
+        <source>bugd.one</source>
+        <target>bugd.one</target>
+      </trans-unit>
+      <trans-unit id="categories.bugdone.button">
+        <source>Report button</source>
+        <target>Meldeknopf</target>
+      </trans-unit>
+      <trans-unit id="categories.bugdone.advanced">
+        <source>Environment and advanced</source>
+        <target>Umgebung und Erweitert</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.projectKey">
+        <source>Project key (bk_live_…)</source>
+        <target>Projekt-Key (bk_live_…)</target>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_bugdone.projectKey">
+        <source>Public project key from bugd.one → Project → Settings. Without a valid key nothing is added to the pages. Never enter the server key (bk_server_…) here – it belongs in the extension configuration.</source>
+        <target>Öffentlicher Projekt-Key aus bugd.one → Projekt → Einstellungen. Ohne gültigen Key gibt die Erweiterung nichts aus. Nie den Server-Key (bk_server_…) hier eintragen – der gehört in die Erweiterungs-Konfiguration.</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.widget">
+        <source>Show the report button</source>
+        <target>Meldeknopf anzeigen</target>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_bugdone.widget">
+        <source>Lets visitors report bugs with text and screenshot (password and payment fields are blacked out), plus photos and voice messages if support is enabled in bugd.one. Error tracking also works without the button.</source>
+        <target>Besucher melden Fehler mit Text und Screenshot (Passwort- und Zahlungsfelder werden geschwärzt), dazu Fotos und Sprachnachrichten, wenn Support in bugd.one aktiv ist. Die Fehlererfassung funktioniert auch ohne Knopf.</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.jsCapture">
+        <source>Capture JavaScript errors</source>
+        <target>JavaScript-Fehler erfassen</target>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_bugdone.jsCapture">
+        <source>Loads the bugd.one crash reporter (≈ 9 KB, never blocks rendering) on every page and reports unhandled errors.</source>
+        <target>Lädt den Crash-Reporter von bugd.one (≈ 9 KB, blockiert den Seitenaufbau nie) auf jeder Seite und meldet unbehandelte Fehler.</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.httpErrors">
+        <source>Also report failed requests</source>
+        <target>Auch fehlgeschlagene Anfragen melden</target>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_bugdone.httpErrors">
+        <source>With JavaScript error tracking: requests from the page to your own site that fail with a server error (5xx) or a network error, e.g. forms or shop requests. Sent: method, path without query string, status code – never request or response bodies.</source>
+        <target>Mit JavaScript-Fehlererfassung: Anfragen der Seite an die eigene Website, die mit einem Serverfehler (5xx) oder Netzwerkfehler scheitern, z. B. Formulare oder Shop-Anfragen. Gesendet werden Methode, Pfad ohne Query-String und Statuscode – nie Inhalte der Anfrage oder Antwort.</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.privacyPage">
+        <source>Privacy policy page</source>
+        <target>Seite der Datenschutzerklärung</target>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_bugdone.privacyPage">
+        <source>Linked next to the consent checkbox of the report form. Empty = privacy policy of bugd.one. Please set it: you are the controller for the reports.</source>
+        <target>Wird im Meldeformular neben der Einwilligung verlinkt. Leer = Datenschutzerklärung von bugd.one. Bitte setzen: Du bist für die Meldungen verantwortlich.</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.audience">
+        <source>Show the report button to</source>
+        <target>Meldeknopf zeigen für</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.audience.enum.everyone">
+        <source>Everyone</source>
+        <target>Alle Besucher</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.audience.enum.frontendUsers">
+        <source>Logged-in frontend users only</source>
+        <target>Nur angemeldete Frontend-Benutzer</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.audience.enum.backendUsers">
+        <source>Logged-in backend users only (for testing)</source>
+        <target>Nur angemeldete Redakteure (zum Testen)</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.buttonStyle">
+        <source>Button style</source>
+        <target>Aussehen des Knopfs</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.buttonStyle.enum.pill">
+        <source>Pill (text on desktop, icon on mobile)</source>
+        <target>Pille (Text am Desktop, Symbol am Handy)</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.buttonStyle.enum.pill-always">
+        <source>Pill with text everywhere</source>
+        <target>Pille überall mit Text</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.buttonStyle.enum.icon">
+        <source>Icon only</source>
+        <target>Nur Symbol</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.buttonStyle.enum.text">
+        <source>Text only</source>
+        <target>Nur Text</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.buttonStyle.enum.tab">
+        <source>Side tab</source>
+        <target>Lasche am Rand</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.position">
+        <source>Button position</source>
+        <target>Position des Knopfs</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.position.enum.bottom-right">
+        <source>Bottom right</source>
+        <target>Unten rechts</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.position.enum.bottom-left">
+        <source>Bottom left</source>
+        <target>Unten links</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.offsetY">
+        <source>Bottom offset in px (optional)</source>
+        <target>Abstand unten in px (optional)</target>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_bugdone.offsetY">
+        <source>Only needed if another floating button (chat, callback, cookie settings) sits in the same corner, e.g. 90. Whole number 0–400. Empty = 16 px. Not used for the side tab.</source>
+        <target>Nur nötig, wenn ein anderer schwebender Knopf (Chat, Rückruf, Cookie-Einstellungen) in derselben Ecke sitzt, z. B. 90. Ganze Zahl 0–400. Leer = 16 px. Gilt nicht für den Seitenreiter.</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.offsetX">
+        <source>Side offset in px (optional)</source>
+        <target>Abstand seitlich in px (optional)</target>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_bugdone.offsetX">
+        <source>Distance from the left or right edge. Only needed if another floating button (chat, callback, cookie settings) sits in the same corner. Whole number 0–400. Empty = 16 px. Not used for the side tab.</source>
+        <target>Abstand vom linken bzw. rechten Rand. Nur nötig, wenn ein anderer schwebender Knopf (Chat, Rückruf, Cookie-Einstellungen) in derselben Ecke sitzt. Ganze Zahl 0–400. Leer = 16 px. Gilt nicht für den Seitenreiter.</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.color">
+        <source>Primary color (optional)</source>
+        <target>Hauptfarbe (optional)</target>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_bugdone.color">
+        <source>Hex color such as #0d9488. Empty = bugd.one default.</source>
+        <target>Hex-Farbe wie #0d9488. Leer = Standardfarbe von bugd.one.</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.environment">
+        <source>Environment</source>
+        <target>Umgebung</target>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_bugdone.environment">
+        <source>Only production triggers e-mails, webhooks and chat messages in bugd.one. Automatic: Development/Testing context and local or private hosts = development.</source>
+        <target>Nur production löst in bugd.one E-Mails, Webhooks und Chat-Nachrichten aus. Automatisch: Anwendungskontext Development/Testing sowie lokale oder private Hosts = development.</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.environment.enum.auto">
+        <source>Automatic</source>
+        <target>Automatisch</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.environment.enum.production">
+        <source>production</source>
+        <target>production</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.environment.enum.staging">
+        <source>staging</source>
+        <target>staging</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.environment.enum.development">
+        <source>development</source>
+        <target>development</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.release">
+        <source>Release (optional)</source>
+        <target>Release (optional)</target>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_bugdone.release">
+        <source>Version shown with reports and crashes. Empty = TYPO3 version.</source>
+        <target>Version, die bei Meldungen und Crashes steht. Leer = TYPO3-Version.</target>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_bugdone.host">
+        <source>Host (advanced)</source>
+        <target>Host (Erweitert)</target>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_bugdone.host">
+        <source>Only change for self-hosting or tests. https only (http only for localhost and private IPs).</source>
+        <target>Nur für Self-Hosting oder Tests ändern. Nur https (http nur für localhost und private IPs).</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

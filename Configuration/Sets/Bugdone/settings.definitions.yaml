@@ -1,0 +1,86 @@
+# Site-Einstellungen (Site Management → Settings → bugd.one). Gleiche Namen wie die Konstanten in
+# Configuration/TypoScript/constants.typoscript – geprüft und kodiert wird alles in Classes/Frontend/Snippet.php.
+# Der geheime Server-Key gehört NICHT hierher (Site-Einstellungen landen in config/sites/…/settings.yaml),
+# sondern in die Erweiterungs-Konfiguration (Admin Tools → Settings → Extension Configuration).
+categories:
+  bugdone: ~
+  bugdone.button:
+    parent: bugdone
+  bugdone.advanced:
+    parent: bugdone
+
+settings:
+  plugin.tx_bugdone.projectKey:
+    default: ''
+    type: string
+    category: bugdone
+  plugin.tx_bugdone.widget:
+    default: true
+    type: bool
+    category: bugdone
+  plugin.tx_bugdone.jsCapture:
+    default: false
+    type: bool
+    category: bugdone
+  plugin.tx_bugdone.httpErrors:
+    default: false
+    type: bool
+    category: bugdone
+  plugin.tx_bugdone.privacyPage:
+    default: 0
+    type: page
+    category: bugdone
+  plugin.tx_bugdone.audience:
+    default: 'everyone'
+    type: string
+    category: bugdone.button
+    enum:
+      - 'everyone'
+      - 'frontendUsers'
+      - 'backendUsers'
+  plugin.tx_bugdone.buttonStyle:
+    default: 'pill'
+    type: string
+    category: bugdone.button
+    enum:
+      - 'pill'
+      - 'pill-always'
+      - 'icon'
+      - 'text'
+      - 'tab'
+  plugin.tx_bugdone.position:
+    default: 'bottom-right'
+    type: string
+    category: bugdone.button
+    enum:
+      - 'bottom-right'
+      - 'bottom-left'
+  plugin.tx_bugdone.offsetY:
+    default: ''
+    type: string
+    category: bugdone.button
+  plugin.tx_bugdone.offsetX:
+    default: ''
+    type: string
+    category: bugdone.button
+  plugin.tx_bugdone.color:
+    default: ''
+    type: string
+    category: bugdone.button
+  plugin.tx_bugdone.environment:
+    default: 'auto'
+    type: string
+    category: bugdone.advanced
+    enum:
+      - 'auto'
+      - 'production'
+      - 'staging'
+      - 'development'
+  plugin.tx_bugdone.release:
+    default: ''
+    type: string
+    category: bugdone.advanced
+  plugin.tx_bugdone.host:
+    default: 'https://bugd.one'
+    type: string
+    category: bugdone.advanced

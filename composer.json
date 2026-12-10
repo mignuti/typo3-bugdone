@@ -1,0 +1,29 @@
+{
+  "name": "mignuti/typo3-bugdone",
+  "type": "typo3-cms-extension",
+  "description": "bugd.one for TYPO3: bug-report button for visitors plus optional JavaScript and PHP error tracking, delivered to your bugd.one dashboard (EU-hosted).",
+  "license": "GPL-2.0-or-later",
+  "homepage": "https://bugd.one/docs#typo3",
+  "authors": [
+    {
+      "name": "Mignuti Media",
+      "email": "media@mignuti.com",
+      "homepage": "https://bugd.one"
+    }
+  ],
+  "require": {
+    "php": "^7.4 || ^8.0",
+    "typo3/cms-core": "^11.5 || ^12.4 || ^13.4 || ^14.0",
+    "typo3/cms-frontend": "^11.5 || ^12.4 || ^13.4 || ^14.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Mignuti\\Bugdone\\": "Classes/"
+    }
+  },
+  "extra": {
+    "typo3/cms": {
+      "extension-key": "bugdone"
+    }
+  }
+}
